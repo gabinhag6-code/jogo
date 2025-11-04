@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>🎭 Abre Alas que Eu Quero Provar! — Carnaval Químico</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<canvas class="conf" id="confetti"></canvas>
+<header>
+  <h1>🎭 Abre Alas que Eu Quero Provar! — Carnaval Químico</h1>
+  <div class="sub">Tema: Álcool e Ácido Carboxílico — Aprenda sambando! 💃🧪</div>
+  <div class="gif-row">
+    <img src="https://media.tenor.com/2J_ZK0FhXgQAAAAd/carnival-dance.gif" alt="carnaval">
+    <img src="https://media.tenor.com/4l1b2d4vVuoAAAAC/confetti.gif" alt="confetti">
+  </div>
+</header>
+
+<main>
+  <div class="panel row">
+    <section class="left">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <div>
+          <div>Escola / Feira: <strong id="schoolName">—</strong></div>
+          <div>Jogador: <strong id="playerNameDisplay">—</strong></div>
+          <div>Pontuação: <strong id="score">0</strong></div>
+        </div>
+        <div style="text-align:right">
+          <div style="font-size:0.9rem">Pergunta <span id="qIdx">0</span>/<span id="qTot">0</span></div>
+          <div class="timerbar"><i id="timerBar" style="width:100%"></i></div>
+          <div style="font-weight:700;margin-top:6px"><span id="timeLeft">30</span>s</div>
+        </div>
+      </div>
+
+      <div style="margin-top:12px;">
+        <div class="pergunta" id="question">Clique em Iniciar para começar!</div>
+        <div class="alternativas" id="answers"></div>
+        <div class="msg" id="messageArea"></div>
+
+        <div class="controls">
+          <button id="startBtn" class="btn">Iniciar jogo 🎉</button>
+          <button id="restartBtn" class="btn small" style="display:none">Reiniciar 🔁</button>
+          <button id="playBtn" class="btn small">▶️ Tocar marchinha</button>
+        </div>
+      </div>
+    </section>
+
+    <aside class="right">
+      <div style="margin-bottom:10px">
+        <label><strong>Nome da escola / feira</strong></label>
+        <input id="schoolInput" placeholder="Ex.: Escola Municipal Sol Nascente" class="player"/>
+        <label style="display:block;margin-top:8px"><strong>Nome do jogador</strong></label>
+        <input id="playerInput" placeholder="Digite seu nome..." class="player"/>
+        <button id="saveNames" class="btn" style="margin-top:8px">Salvar nomes</button>
+      </div>
+
+      <div style="margin-top:10px" class="panel">
+        <strong>Cartas coletadas</strong>
+        <ul id="cards" style="padding-left:16px;margin-top:8px">
+          <li>Álcool: <span id="cAlc">0</span></li>
+          <li>Ácido: <span id="cAcid">0</span></li>
+          <li>Éster: <span id="cEster">0</span></li>
+          <li>Água: <span id="cWater">0</span></li>
+        </ul>
+      </div>
+
+      <div style="margin-top:10px" class="panel">
+        <strong>Ranking (global)</strong>
+        <ol id="rankList" style="margin-top:8px;padding-left:18px"></ol>
+        <button id="clearRank" class="btn small" style="margin-top:8px">Limpar ranking (local)</button>
+      </div>
+    </aside>
+  </div>
+
+  <div style="margin-top:14px" class="panel">
+    <strong>Contexto rápido</strong>
+    <p>Álcoois: –OH | Ácidos carboxílicos: –COOH. Quando reagem, formam Éster + Água — compostos com cheiros e sabores! 🍓</p>
+    <p>Mensagens: "Arrasou, folião químico!", "Continue sambando no conhecimento!", "Você brilhou como um éster de carnaval!"</p>
+  </div>
+
+  <footer>
+    Dica: toque em "▶️ Tocar marchinha" para ouvir a música de carnaval 🎵
+  </footer>
+</main>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

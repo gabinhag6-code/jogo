@@ -1,0 +1,25 @@
+ :root{ --bg:linear-gradient(180deg,#fff8fb,#ffe6f0); --accent:#ff0066; --gold:#ffcc00; --green:#00a65a; --card:#ffffffcc; }
+body{ margin:0; font-family:Inter, system-ui, Arial; background:var(--bg); color:#222; }
+header{padding:18px; text-align:center; background:radial-gradient(circle at 10% 10%, #fff2f7, #ffdff0); box-shadow:0 4px 14px rgba(0,0,0,0.06)}
+h1{margin:0;font-size:1.4rem}
+.sub{color:#333; margin-top:6px; font-size:0.95rem}
+main{max-width:980px;margin:18px auto;padding:12px}
+.panel{background:var(--card); padding:14px; border-radius:12px; box-shadow:0 8px 24px rgba(0,0,0,0.06)}
+.row{display:flex; gap:14px; align-items:flex-start; flex-wrap:wrap}
+.left{flex:1 1 600px}
+.right{width:320px}
+.pergunta{font-weight:700; font-size:1.15rem; margin:8px 0}
+.alternativas{display:flex; flex-direction:column; gap:10px}
+button.alt{background:linear-gradient(90deg,#ff9ac8,#ff6aa6); border:none;color:#fff;padding:12px;border-radius:10px;font-size:1rem;cursor:pointer;box-shadow:0 6px 12px rgba(255,105,180,0.14)}
+.controls{display:flex; gap:8px; margin-top:10px; flex-wrap:wrap}
+.btn{background:linear-gradient(90deg,var(--accent),#ff3b8a); color:#fff;border:none;padding:10px 12px;border-radius:10px;cursor:pointer}
+.small{padding:8px}
+.timerbar{height:12px;background:#eee;border-radius:999px;overflow:hidden;margin-top:8px}
+.timerbar > i{display:block;height:12px;background:linear-gradient(90deg,var(--gold),var(--accent)); width:100%}
+.gif-row{display:flex;gap:8px;justify-content:center;margin:10px 0}
+.gif-row img{width:86px;height:56px;object-fit:cover;border-radius:8px}
+input.player{width:100%;padding:10px;border-radius:8px;border:1px solid #ddd}
+.ranking li{background:#fff;padding:8px;border-radius:8px;margin-bottom:6px}
+footer{margin-top:14px;text-align:center;color:#555;font-size:0.9rem}
+.msg{font-weight:700;margin-top:8px}
+canvas.conf{position:fixed;left:0;top:0;pointer-events:none;width:100%;height:100%;z-index:4}
